@@ -1,0 +1,24 @@
+name: pages_demo
+description: A simple Flutter app with Home, About, and Contact pages.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # To use a local image instead of the network image, uncomment these
+  # two lines and put your file at assets/images/home.jpg
+  # assets:
+  #   - assets/images/
